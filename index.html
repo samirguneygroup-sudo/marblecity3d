@@ -5,15 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#10151b">
 <meta name="description" content="Premium interaktiv 3D villa şourumu: mərkəzi düz oval pilləkən, detalı insan avatarı, təbii yerimə animasiyası, avtomatik sürüşən hamam qapısı, PBR materiallar və gecə təqdimatı.">
-<meta name="robots" content="index,follow">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="az_AZ">
-<meta property="og:title" content="Villa 3D — Premium virtual şourum">
-<meta property="og:description" content="Villanı 3D formatda gəzin, mərmər və fasad rənglərini seçin, interyeri və işıqlandırmanı canlı dəyişin.">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Villa 3D — Premium virtual şourum">
-<meta name="twitter:description" content="İnteraktiv 3D villa şourumu — material və fasad seçimləri ilə.">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <title>Villa 3D — Premium virtual şourum · Mərkəzi oval pilləkən və avatar</title>
 <style>
 :root{color-scheme:dark;--bg:#10151b;--panel:#171e26;--panel-2:#1c2530;--line:#2d3946;--text:#edf1f4;--muted:#9ba8b4;--gold:#c7a36a;--gold-2:#e5c58d;--ok:#8fc6a3;--danger:#e5a0a0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -73,21 +64,18 @@
 
 </style>
 <style>
-#contactBar{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 12px;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));background:#10151b;border-top:1px solid #c7a36a;color:#edf1f4;font:600 14px system-ui,sans-serif}
-#contactBar a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;text-decoration:none;font-weight:700;white-space:nowrap}
-#contactBar .wa{background:#25d366;color:#06240f}#contactBar .ig{border:1px solid #e5c58d;color:#e5c58d}
-body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))!important}
-@media(max-width:700px){#contactBar span{width:100%;text-align:center;font-size:12px}#contactBar{gap:6px 8px}#contactBar a{font-size:11px;min-height:36px;padding:0 8px}body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))!important}}
-@media(max-width:700px){#contactBar{display:grid;grid-template-columns:1fr 1fr;gap:6px}#contactBar span{grid-column:1/-1}#contactBar a{justify-content:center;min-width:0;white-space:normal;text-align:center;overflow-wrap:anywhere;line-height:1.2}body{padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))!important}}
-@media(min-width:701px) and (max-width:1500px){body{padding-bottom:calc(114px + env(safe-area-inset-bottom,0px))!important}}
+.tag-row{position:absolute;top:18px;left:18px;right:10px;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:8px;pointer-events:none}
+.tag-row .stage-tag{position:static}
+.social{display:flex;gap:6px;pointer-events:auto}
+.social a{position:relative;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.35);color:#fff;font:700 11px system-ui,sans-serif;text-decoration:none}
+.social img{filter:brightness(0) invert(1)}.social sup{position:absolute;right:-2px;bottom:-2px;background:#fff;color:#111;border-radius:50%;width:14px;height:14px;line-height:14px;text-align:center;font-size:9px}
+@media(max-width:700px){.tag-row{top:10px;left:10px}}
 </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>.social i{display:none;font-size:20px}.social a{width:38px;height:38px}.icons-ready .social i{display:inline-block}.icons-ready .social b{display:none}</style>
+<script id="ic">window.addEventListener('load',()=>{if(document.fonts)document.fonts.load('400 20px "Font Awesome 6 Brands"','\uf232').then(f=>{if(f.length)document.documentElement.classList.add('icons-ready')}).catch(()=>{})})</script>
 </head>
 <body>
-<div id="contactBar"><span>Məsləhət və sifariş üçün bizimlə əlaqə saxlayın</span>
-<a class="wa" id="selectionWhatsapp" href="https://wa.me/994993166605?text=Salam%2C%20Villa%203D%20sourumundan%20melumat%20almaq%20isteyirem." target="_blank" rel="noopener">Seçimləri WhatsApp-a göndər · 099 316 66 05</a>
-<a class="ig" href="https://instagram.com/marble_city_official" target="_blank" rel="noopener">Instagram @marble_city_official</a>
-<a class="ig" href="https://instagram.com/marblecity_istehsalat" target="_blank" rel="noopener">Instagram @marblecity_istehsalat</a>
-<a class="ig" href="https://www.tiktok.com/@marblecity_istehsalat" target="_blank" rel="noopener">TikTok @marblecity_istehsalat</a></div>
 <header class="topbar">
   <div class="brand" aria-label="Villa 3D şourum">
     <div class="brand-mark" aria-hidden="true">V</div>
@@ -102,7 +90,7 @@ body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))!important}
 <main class="workspace">
   <section class="stage" aria-label="Villanın interaktiv 3D görünüşü">
     <div id="v"></div>
-    <div class="stage-tag"><span class="live-dot"></span> 3D canlı baxış <span aria-hidden="true">·</span> <span id="stageMode">Eksteryer</span></div>
+    <div class="tag-row"><div class="stage-tag"><span class="live-dot"></span> 3D canlı baxış <span aria-hidden="true">·</span> <span id="stageMode">Eksteryer</span></div><nav class="social" aria-label="Əlaqə"><a href="https://wa.me/994993166605?text=Salam%2C%20villa%20%C5%9Fourumundan%20yaz%C4%B1ram." target="_blank" rel="noopener" style="background:#25d366" aria-label="WhatsApp 099 316 66 05" title="Məsləhət və sifariş: WhatsApp 099 316 66 05"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><b>WA</b></a><a href="https://instagram.com/marble_city_official" target="_blank" rel="noopener" style="background:#d62976" aria-label="Instagram marble_city_official" title="Məsləhət və sifariş: Instagram marble_city_official"><i class="fa-brands fa-instagram" aria-hidden="true"></i><b>IG</b></a><a href="https://instagram.com/marblecity_istehsalat" target="_blank" rel="noopener" style="background:#962fbf" aria-label="Instagram marblecity_istehsalat" title="Məsləhət və sifariş: Instagram marblecity_istehsalat"><i class="fa-brands fa-instagram" aria-hidden="true"></i><b>IG</b><sup>2</sup></a><a href="https://www.tiktok.com/@marblecity_istehsalat" target="_blank" rel="noopener" style="background:#000" aria-label="TikTok marblecity_istehsalat" title="Məsləhət və sifariş: TikTok marblecity_istehsalat"><i class="fa-brands fa-tiktok" aria-hidden="true"></i><b>TT</b></a></nav></div>
     <div class="stage-help"><strong>İdarəetmə:</strong> sürüşdür – fırlat · təkər – yaxınlaşdır · sağ düymə – hərəkət etdir</div>
     <div class="stage-corner">DRAG&nbsp; / &nbsp;ZOOM&nbsp; / &nbsp;EXPLORE</div>
     <div class="walk-hud" id="walkHud" hidden>
@@ -132,7 +120,7 @@ body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))!important}
             <div class="travel-copy">
               <div class="travel-kicker"><span>VİRTUAL GƏZİNTİ</span><span class="travel-status"><i></i><b id="travelStatusLabel">HAZIRDIR</b></span></div>
               <h2 id="travelTitle">Səyahət rejimi</h2>
-              <p>Villanın otaqlarında və həyətində sərbəst gəzin; birinci və üçüncü şəxs görünüşləri arasında seçim edin.</p>
+              <p>Villanın otaqlarında və həyətində birinci şəxs görünüşü ilə sərbəst gəzin.</p>
             </div>
           </div>
           <button class="travel-launch" id="travelModeButton" type="button" aria-pressed="false" aria-label="Səyahət rejimini başlat">
@@ -205,7 +193,7 @@ Object.values(G).forEach(g=>S.add(g));
 const M=(c,o={})=>{const m=new THREE.MeshStandardMaterial({color:c,roughness:.75,...o});m.color.convertSRGBToLinear();m.emissive.convertSRGBToLinear();return m};
 const wall=M(0xe8e1d6,{roughness:.88}),pillarMaterial=M(0xb8a68d,{roughness:.52,metalness:.04}),wood=M(0x5a3b28,{roughness:.62}),cream=M(0xd9c8ab,{roughness:.82}),bronze=M(0x8c6a45,{metalness:.55,roughness:.34}),
 gold=M(0xc9a24e,{metalness:.72,roughness:.28}),black=M(0x1c1c1e,{roughness:.38}),white=M(0xf4f2ee,{roughness:.32}),green=M(0x3f6b3a),grass=M(0x52703f,{roughness:.96}),
-glass=new THREE.MeshPhysicalMaterial({color:0xb8d6e5,metalness:.02,roughness:.055,transmission:.62,thickness:.16,ior:1.48,clearcoat:1,clearcoatRoughness:.035,transparent:true,opacity:.34,envMapIntensity:2.2,depthWrite:false,side:THREE.DoubleSide}),
+glass=new THREE.MeshPhysicalMaterial({color:0xb8d6e5,metalness:.02,roughness:.055,transmission:.62,ior:1.48,clearcoat:1,clearcoatRoughness:.035,transparent:true,opacity:.34,envMapIntensity:2.2,depthWrite:false,side:THREE.DoubleSide}),
 led=M(0xffdda0,{emissive:0xffb955}),lamp=M(0xfff0d0,{emissive:0xffc877}),
 water=new THREE.MeshPhysicalMaterial({color:0x68cbd0,emissive:0x062a34,emissiveIntensity:.12,transparent:true,opacity:.97,metalness:.035,roughness:.055,clearcoat:1,clearcoatRoughness:.025,reflectivity:.85,ior:1.333,envMapIntensity:2.0,side:THREE.DoubleSide});
 function add(g,geo,m,x,y,z){const o=new THREE.Mesh(geo,m);o.position.set(x,y,z);o.castShadow=!m.transparent;o.receiveShadow=true;g.add(o);return o}
@@ -1036,48 +1024,31 @@ BATH_SLIDE_DOOR.position.z=-2.60-1.66*BATH_DOOR_OPEN;
 FRONT_DOORS.forEach(([g,k])=>{const near=walkMode&&walkPlayer.y<1.5&&Math.abs(walkPlayer.x)<2.4&&Math.abs(walkPlayer.z-5.1)<2.2;g.rotation.y+=((near?-k*1.5:0)-g.rotation.y)*ease});gv+=(gt-gv)*ease;W.forEach(([g,c,o])=>{g.position.set(c[0]+(o[0]-c[0])*gv,0,c[1]+(o[1]-c[1])*gv);g.rotation.y=c[2]+(o[2]-c[2])*gv});gn+=(gq-gn)*ease;H.forEach(([g,s])=>g.rotation.y=s*1.5*gn);F.forEach((f,i)=>f.scale.y=1+.2*Math.sin(clock.elapsedTime*7+i*2));water.normalMap.offset.x=(clock.elapsedTime*.012)%1;water.normalMap.offset.y=(clock.elapsedTime*.008)%1;
 animatePoolFountain(clock.elapsedTime);const waterPos=poolSurface.geometry.attributes.position;for(let i=0;i<waterPos.count;i++){const px=waterPos.getX(i),py=waterPos.getY(i);waterPos.setZ(i,.012*Math.sin(px*1.35+clock.elapsedTime*1.15)*Math.cos(py*1.7-clock.elapsedTime*.82)+.006*Math.sin((px+py)*3.1+clock.elapsedTime*1.7))}waterPos.needsUpdate=true;poolSurface.geometry.computeVertexNormals();R.render(S,C)});
 
-// Share the visitor's current configuration only after an explicit WhatsApp click.
-const selectionWhatsapp=document.getElementById('selectionWhatsapp');
-if(selectionWhatsapp){
-  selectionWhatsapp.addEventListener('click',()=>{
-    const activeText=(selector,fallback)=>document.querySelector(selector)?.textContent?.trim()||fallback;
-    const currentCamera=activeText('#cam [aria-pressed="true"]','Eksteryer');
-    const currentView=activeText('#viewMode [aria-pressed="true"]','Tam ev');
-    const currentStone=activeText('#stone [aria-pressed="true"]','Standart material');
-    const currentWall=activeText('#wallPalette [aria-pressed="true"] .swatch-name','İsti fil sümüyü');
-    const currentColumn=activeText('#columnPalette [aria-pressed="true"] .swatch-name','Şampan travertin');
-    const lines=[
-      'Salam! Villa 3D virtual şourumunda bu seçimləri etdim:',
-      'Kamera: '+currentCamera,
-      'Model görünüşü: '+currentView,
-      'İşıqlandırma: '+(N?'Gecə':'Gündüz'),
-      'Material zonası: '+(document.getElementById('activeZoneTitle')?.textContent||'—'),
-      'Seçilmiş daş: '+currentStone,
-      'Divar rəngi: '+currentWall,
-      'Sütun rəngi: '+currentColumn,
-      'Jalüz: '+(blindsClosed?'Bağlı':'Açıq'),
-      'Şüşələr: '+(gt?'Açıq':'Bağlı'),
-      'Darvaza: '+(gq?'Açıq':'Bağlı'),
-      'Hovuz fəvvarəsi: '+(poolFountainOn?'Aktiv':'Sönülü'),
-      'Virtual gəzinti: '+(walkMode?'Aktiv':'Deaktiv'),
-      'Kamera görünüşü: '+(walkCameraMode==='third'?'3-cü şəxs':'1-ci şəxs'),
-      'Əlaqə: 099 316 66 05'
-    ];
-    const pageUrl=location.protocol==='http:'||location.protocol==='https:'?location.href:'';
-    if(pageUrl) lines.push('Sayt: '+pageUrl);
-    selectionWhatsapp.href='https://wa.me/994993166605?text='+encodeURIComponent(lines.join('\n'));
-  },{passive:true});
-}
-
 // Interface-level actions.
 document.getElementById('resetBtn').addEventListener('click',()=>{if(walkMode)setWalkMode(false);go(0)});
 const themeBtn=document.getElementById('themeBtn');themeBtn.addEventListener('click',()=>{const light=document.documentElement.dataset.theme!=='light';document.documentElement.dataset.theme=light?'light':'dark';themeBtn.textContent=light?'Tünd tema':'Açıq tema';themeBtn.setAttribute('aria-pressed',String(light))});
-const fsBtn=document.getElementById('fullscreenBtn');fsBtn.addEventListener('click',async()=>{try{if(!document.fullscreenElement){await document.documentElement.requestFullscreen()}else{await document.exitFullscreen()}}catch(err){console.warn('Tam ekran rejimi mümkün olmadı:',err)}});document.addEventListener('fullscreenchange',()=>{fsBtn.innerHTML=document.fullscreenElement?'Tam ekrandan çıx ⛶':'<span class="long-label">Tam ekran</span><span aria-hidden="true"> ⛶</span>';setTimeout(size,50)});
 lightingButton.setAttribute('aria-pressed','false');
 const loading=document.getElementById('loadingStatus');loading.hidden=true;
 
   }
   load(0);
 })();
+</script>
+<style>
+body.full .stage{position:fixed!important;inset:0;z-index:2000;width:100%;height:100%}
+#fsExit{display:none;position:fixed;right:10px;top:calc(10px + env(safe-area-inset-top,0px));z-index:2100;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(13,19,25,.75);color:#fff;font-size:18px;cursor:pointer}
+body.full #fsExit{display:block}body.full .tag-row{right:60px}
+</style>
+<button id="fsExit" type="button" aria-label="Tam ekrandan çıx">✕</button>
+<script id="fs">
+(()=>{const d=document,root=d.documentElement,fsEl=()=>d.fullscreenElement||d.webkitFullscreenElement,resize=()=>setTimeout(()=>window.dispatchEvent(new Event('resize')),80);
+function set(on){d.body.classList.toggle('full',on);
+  /* iPhone brauzerində sistem tam ekranı yoxdur: görüntü onsuz da bütün pəncərəni tutur */
+  try{const req=root.requestFullscreen||root.webkitRequestFullscreen,exit=d.exitFullscreen||d.webkitExitFullscreen;
+    const p=on?(req&&!fsEl()&&req.call(root)):(exit&&fsEl()&&exit.call(d));if(p&&p.catch)p.catch(()=>{})}catch(e){}
+  resize()}
+d.getElementById('fullscreenBtn').addEventListener('click',()=>set(!d.body.classList.contains('full')));
+d.getElementById('fsExit').addEventListener('click',()=>set(false));
+for(const ev of['fullscreenchange','webkitfullscreenchange'])d.addEventListener(ev,()=>{if(!fsEl())d.body.classList.remove('full');resize()});})();
 </script>
 </body></html>
